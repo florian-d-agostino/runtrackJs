@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(73, 129, 121);
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: rgb(40, 88, 210);
+    color: rgb(251, 249, 247);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    outline: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+button:hover {
+    background-color: rgb(62, 102, 203);
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgb(33, 39, 54);
+}
+
+
+#texte {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(241, 206, 234);
+    font-family: 'Roboto', sans-serif;
+    text-shadow: 0 5px 15px rgb(21, 23, 28);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}

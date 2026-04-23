@@ -1,0 +1,26 @@
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 920px;
+}
+
+
+
+body.light {
+    background-color: #fff;
+    color: #000;
+}
+
+body.dark {
+    background-color: #333;
+    color: #fff;
+}
+
+#toggle-theme {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}

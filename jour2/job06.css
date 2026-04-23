@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    transition: background-color 0.5s ease;
+}
+
+.laPlateforme {
+    background-color: #005FFF;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
