@@ -1,0 +1,14 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    background : radial-gradient(circle, #37424e, #2d3261);
+}
+
+#button {
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+}
